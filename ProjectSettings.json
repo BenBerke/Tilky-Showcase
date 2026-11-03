@@ -1,8 +1,19 @@
 {
+    "eventTags": [
+        6,
+        7,
+        8
+    ],
+    "eventVariables": [],
     "formatVersion": 1,
-    "nextTagId": 4,
+    "nextEventVariableId": 1,
+    "nextTagId": 9,
     "tagToId": {
-        "coin": 2,
+        "BlueKey": 5,
+        "Door Locked Door": 7,
+        "Door Wooden Door": 6,
+        "Lift Lift": 8,
+        "Player": 4,
         "target": 3
     }
 }

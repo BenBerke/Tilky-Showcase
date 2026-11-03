@@ -6,7 +6,7 @@
 -- The sky itself is set up in World Settings > Rendering > Sky; this script
 -- only changes it while the game runs.
 --
--- Shows: the Game.SetSky... functions, blending colours over time, and
+-- Shows: the Game.Sky table, blending colours over time, and
 -- driving a sector's light from an entity script.
 
 public Sector courtyard = nil     -- the sector lit by the sky
@@ -25,18 +25,18 @@ local toTint              -- the tint the blend is heading to
 local blend = 1           -- 0 = just started, 1 = finished
 
 function Start()
-    fromTint = Game.GetSkyTint()
+    fromTint = Game.Sky.tint
     toTint = fromTint
 
     -- The clouds drift slowly while the game runs.
-    Game.SetSkyRotationSpeed(1.5)
+    Game.Sky.rotationSpeed = 1.5
 end
 
 function Choose(index)
     local t = times[index]
 
     -- Start a new blend from whatever the sky looks like right now.
-    fromTint = Game.GetSkyTint()
+    fromTint = Game.Sky.tint
     toTint = t.sky
     blend = 0
 
@@ -63,5 +63,5 @@ function Update()
     -- Move `blend` from 0 to 1 over blendSeconds, then mix the two tints:
     -- tint = from + (to - from) * blend.
     blend = math.min(1, blend + GameTime.deltaTime / blendSeconds)
-    Game.SetSkyTint(fromTint + (toTint - fromTint) * blend)
+    Game.Sky.tint = fromTint + (toTint - fromTint) * blend
 end

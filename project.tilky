@@ -1,6 +1,19 @@
 {
     "assetsFolder": "Assets",
-    "engineVersion": "",
+    "engineVersion": "2.0.0",
     "lastOpenLevel": "Showcase 01 - First Steps",
-    "name": "Tilky Showcase"
+    "name": "Tilky Showcase",
+    "levels": [
+        "Showcase 01 - First Steps",
+        "Showcase 02 - Doors and Keys",
+        "Showcase 03 - Moving Floors",
+        "Showcase 04 - Lighting",
+        "Showcase 05 - Collectibles",
+        "Showcase 06 - Flipbook Animation",
+        "Showcase 07 - Sound",
+        "Showcase 08 - Open Sky",
+        "Showcase 09 - Target Practice",
+        "Showcase 10 - Room Over Room",
+        "Showcase 11 - 3D Models"
+    ]
 }

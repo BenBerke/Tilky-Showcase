@@ -1,7 +1,7 @@
 -- Prompt.lua
--- The "Press E to ..." message in the middle of the screen. Doors, switches,
--- levers and radios call this script instead of each changing the text
--- themselves:
+-- The "Press E to ..." message in the middle of the screen. The lever, the
+-- radio and the food stand call this script instead of each changing the
+-- text themselves:
 --
 --     local prompt = Game.FindEntity("HUD Prompt"):GetScript("Prompt")
 --     prompt:Show("door 3", "Press E to open")

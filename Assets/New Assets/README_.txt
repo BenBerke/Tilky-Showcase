@@ -5,7 +5,7 @@
 --  PLAYING THE SHOWCASE
 -- ----------------------------------------------------------------------------
 --
---  1. Open the Asset Browser and go "Assets" "01 First Steps".
+--  1. Open the Asset Browser and go "Assets" "New Assets" "01 First Steps".
 --  2. Double-click "Showcase 01 - First Steps" to open the level.
 --  3. Click the Play button (Save & Play) in the toolbar at the top of the
 --     screen to run it.
@@ -42,11 +42,17 @@
 --  10 Room Over Room       one sector with two storeys stacked on top of each other
 --  11 3D Models            furniture, spinning cars, a model swapper, a garden
 --
---  Each folder holds that level's file, its scripts (in "Scripts") and its
---  art. "Shared" holds the textures and the scripts every level uses.
---  Every script explains itself in the comments at its top: open one from a
---  Custom Script component with "Open File", or double-click it in the
---  Asset Browser.
+--  Each folder holds that level's file and its art. "Shared" holds the
+--  textures and the scripts more than one level uses.
+--
+--  Most of the gameplay is built with events and dispatches, not scripts. An
+--  event is something that happens, and a dispatch is what it does. Comments
+--  pinned to the map in the 2D editor say which ones to look at: select the
+--  object and open Events and Dispatches in its inspector.
+--
+--  Scripts do what events don't. Every script explains itself in the comments
+--  at its top: open one from a Custom Script component with "Open File", or
+--  double-click it in the Asset Browser.
 --  README.txt has a short list of the scripts; CREDITS.txt lists where the
 --  free (CC0) art and sounds came from.
 --
@@ -67,9 +73,8 @@
 --    - Each export replaces the previous one in that folder.
 --    - Scripts are compiled during the export; the exported game doesn't
 --      contain your .lua source files.
---    - The exported game starts on the FIRST level file under Assets in
---      alphabetical order (folders included), which in this project is
---      "Showcase 01 - First Steps".
+--    - The exported game starts on the first level in the project's Levels
+--      list, which in this project is "Showcase 01 - First Steps".
 --
 -- ============================================================================
 
