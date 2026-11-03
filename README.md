@@ -28,7 +28,7 @@ Open a level in the 2D editor. Comments pinned to the map name the events and di
 2. Extract it into `Documents/Tilky Engine/Projects/`, so you get `Projects/Tilky Showcase/project.tilky`.
 3. Open the project from the Tilky launcher, then press Play. Each level's exit loads the next one.
 
-`Assets/New Assets/README.txt` explains the controls and how to export a game.
+`Assets/New Assets/README_.txt` explains the controls and how to export a game.
 
 Requires Tilky Engine 2.0.0 or newer, because the levels use the current level format and events.
 
