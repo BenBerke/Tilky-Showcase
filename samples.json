@@ -11,6 +11,17 @@
       "size": 2891075,
       "sha256": "8dc7dc4606e453bf1b2ab7aa04f8cfda877341cca19d338ea2e2532c9105cddd",
       "minEngineVersion": "2.0.0"
+    },
+    {
+      "id": "tilky-tech-demo",
+      "name": "3D Tech Demo",
+      "version": "1.0.0",
+      "description": "The Lodge: a short first-person melee level with 3D characters, dialogue choices, dynamic lights, materials, model animations and a cinematic post shader.",
+      "projectFolder": "3D Tech Demo",
+      "downloadUrl": "https://github.com/BenBerke/Tilky-Showcase/releases/download/tech-demo-v1.0.0/3D_Tech_Demo-1.0.0.zip",
+      "size": 33125886,
+      "sha256": "9fe433553b12b605a6a8c6ad98204a173e5a13beb846a6116d51f8dddcd22e6c",
+      "minEngineVersion": "2.3.0"
     }
   ]
 }
