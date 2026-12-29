@@ -4,13 +4,13 @@
     {
       "id": "tilky-showcase",
       "name": "Tilky Showcase",
-      "version": "2.0.0",
-      "description": "Eleven short levels, each showing one feature: movement, doors, lifts, lighting, collectibles, flipbooks, sound, skybox, raycasts, room over room and 3D models. Built mostly with events and dispatches; every script is fully commented.",
+      "version": "2.3.0",
+      "description": "Twenty short levels, each showing one feature: from movement, doors, lifts, sound and 3D models to lights and shadows, materials, gateways, dialogue, visual scripting, shaders and a third person camera. Built mostly with events and dispatches; every script is fully commented.",
       "projectFolder": "Tilky Showcase",
-      "downloadUrl": "https://github.com/BenBerke/Tilky-Showcase/releases/download/v2.0.0/Tilky_Showcase-2.0.0.zip",
-      "size": 2891075,
-      "sha256": "8dc7dc4606e453bf1b2ab7aa04f8cfda877341cca19d338ea2e2532c9105cddd",
-      "minEngineVersion": "2.0.0"
+      "downloadUrl": "https://github.com/BenBerke/Tilky-Showcase/releases/download/v2.3.0/Tilky_Showcase-2.3.0.zip",
+      "size": 7209324,
+      "sha256": "24c5768e1949972ab802f6e6c5d4c63f78b2403ef886aaa94599d6fbc0761acc",
+      "minEngineVersion": "2.3.0"
     },
     {
       "id": "tilky-tech-demo",
