@@ -1,0 +1,110 @@
+{
+	"blocks": [
+		{
+			"def": "event.ontrigger{contact}",
+			"id": 0,
+			"inputs": [
+				{
+					"choice": "OnTriggerEnter"
+				}
+			],
+			"next": 1,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"bodies": [
+				3,
+				null
+			],
+			"def": "flow.if",
+			"id": 1,
+			"inputs": [
+				{
+					"block": 2
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "call.Entity.HasTag",
+			"id": 2,
+			"inputs": [
+				{
+					"local": "other",
+					"source": 0
+				},
+				"Player"
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "set.Rigidbody.velocity",
+			"id": 3,
+			"inputs": [
+				{
+					"block": 4
+				},
+				{
+					"block": 5
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "get.Entity.{component}",
+			"id": 4,
+			"inputs": [
+				{
+					"local": "other",
+					"source": 0
+				},
+				{
+					"choice": "rigidbody"
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "vector.vector3",
+			"id": 5,
+			"inputs": [
+				0.0,
+				{
+					"variable": 0
+				},
+				0.0
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		}
+	],
+	"nextBlockId": 6,
+	"nextVariableId": 1,
+	"variables": [
+		{
+			"default": 520.0,
+			"id": 0,
+			"name": "throwSpeed",
+			"public": true,
+			"type": "number"
+		}
+	],
+	"version": 1
+}

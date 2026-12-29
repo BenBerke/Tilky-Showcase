@@ -18,6 +18,17 @@ Textures (Shared/Textures) - ambientCG, CC0 1.0 (https://ambientcg.com)
     dirt.png            Ground037
   (colour maps only, resized to 256 x 256)
 
+Material maps (13 Materials/Textures) - ambientCG, CC0 1.0
+    bricks              Bricks075A
+    paving              PavingStones131
+    metal, panel        Metal032
+    tiles               Tiles107
+    lava                Lava004
+  (resized to 512 x 512; the lamps on the panel are drawn on top)
+
+Made for this project, CC0 1.0
+    robot.glb, windmill.glb, water.png, lamp_glow.png
+
 Sky (08 Open Sky/Sky/partly_cloudy.jpg) - Poly Haven, CC0 1.0 (https://polyhaven.com)
     "Kloofendal 48d Partly Cloudy (Pure Sky)" by Greg Zaal and Jarod Guest,
     tonemapped JPG resized to 2048 x 1024.

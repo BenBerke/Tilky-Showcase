@@ -1,6 +1,6 @@
 {
     "assetsFolder": "Assets",
-    "engineVersion": "2.0.0",
+    "engineVersion": "2.3.0",
     "lastOpenLevel": "Showcase 01 - First Steps",
     "name": "Tilky Showcase",
     "levels": [
@@ -14,6 +14,16 @@
         "Showcase 08 - Open Sky",
         "Showcase 09 - Target Practice",
         "Showcase 10 - Room Over Room",
-        "Showcase 11 - 3D Models"
-    ]
+        "Showcase 11 - 3D Models",
+        "Showcase 12 - Lights and Shadows",
+        "Showcase 13 - Materials",
+        "Showcase 14 - Model Animation",
+        "Showcase 15 - Gateways",
+        "Showcase 16 - Talking",
+        "Showcase 17 - Visual Scripting",
+        "Showcase 18 - Shaders",
+        "Showcase 19 - Player Moves",
+        "Showcase 20 - Third Person"
+    ],
+    "texelsPerUnit": 1.0
 }

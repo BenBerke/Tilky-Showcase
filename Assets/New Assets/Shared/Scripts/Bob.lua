@@ -7,7 +7,7 @@
 -- Shows: a small script working alongside events, for the kind of smooth
 -- movement that events don't do.
 
-public number bobHeight = 2
+public number bobHeight = 8
 public number bobSpeed = 3
 
 local baseHeight = 0

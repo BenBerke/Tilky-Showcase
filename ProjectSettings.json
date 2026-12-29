@@ -6,12 +6,192 @@
     ],
     "eventVariables": [],
     "formatVersion": 1,
+    "messageTemplates": {
+        "convertedLevelStyles": [],
+        "templates": [
+            {
+                "color": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "duration": 3.0,
+                "id": 1,
+                "name": "Default",
+                "style": {
+                    "align": "center",
+                    "anchor": "top_center",
+                    "background": false,
+                    "backgroundColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.6000000238418579
+                    ],
+                    "backgroundTexture": "",
+                    "fadeIn": 0.0,
+                    "fadeOut": 0.0,
+                    "font": "",
+                    "fontSize": 36.0,
+                    "maxMessages": 5,
+                    "offset": [
+                        0.0,
+                        100.0
+                    ],
+                    "outline": false,
+                    "outlineColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "outlineThickness": 2.0,
+                    "padding": [
+                        16.0,
+                        8.0
+                    ],
+                    "shadow": false,
+                    "shadowColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.75
+                    ],
+                    "shadowOffset": [
+                        2.0,
+                        2.0
+                    ],
+                    "spacing": 8.0,
+                    "stack": false,
+                    "wrapWidth": 0.0
+                }
+            },
+            {
+                "color": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "duration": 5.0,
+                "id": 3206178906,
+                "name": "Dialogue",
+                "style": {
+                    "align": "center",
+                    "anchor": "bottom_center",
+                    "background": true,
+                    "backgroundColor": [
+                        0.05000000074505806,
+                        0.05999999865889549,
+                        0.10000000149011612,
+                        0.8500000238418579
+                    ],
+                    "backgroundTexture": "",
+                    "fadeIn": 0.10000000149011612,
+                    "fadeOut": 0.25,
+                    "font": "",
+                    "fontSize": 32.0,
+                    "maxMessages": 5,
+                    "offset": [
+                        0.0,
+                        -150.0
+                    ],
+                    "outline": false,
+                    "outlineColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "outlineThickness": 2.0,
+                    "padding": [
+                        28.0,
+                        20.0
+                    ],
+                    "shadow": false,
+                    "shadowColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.75
+                    ],
+                    "shadowOffset": [
+                        2.0,
+                        2.0
+                    ],
+                    "spacing": 8.0,
+                    "stack": false,
+                    "typewriter": true,
+                    "typingSound": "New Assets/08 Open Sky/Sounds/select.wav",
+                    "typingSoundVolume": 0.25,
+                    "wrapWidth": 900.0
+                }
+            },
+            {
+                "color": [
+                    1.0,
+                    0.75,
+                    0.20000000298023224
+                ],
+                "duration": 2.5,
+                "id": 75477451,
+                "name": "Warning",
+                "style": {
+                    "align": "center",
+                    "anchor": "center",
+                    "background": false,
+                    "backgroundColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.6000000238418579
+                    ],
+                    "backgroundTexture": "",
+                    "fadeIn": 0.0,
+                    "fadeOut": 0.4000000059604645,
+                    "font": "",
+                    "fontSize": 48.0,
+                    "maxMessages": 5,
+                    "offset": [
+                        0.0,
+                        -160.0
+                    ],
+                    "outline": true,
+                    "outlineColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "outlineThickness": 3.0,
+                    "padding": [
+                        16.0,
+                        8.0
+                    ],
+                    "shadow": false,
+                    "shadowColor": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.75
+                    ],
+                    "shadowOffset": [
+                        2.0,
+                        2.0
+                    ],
+                    "spacing": 8.0,
+                    "stack": false,
+                    "wrapWidth": 0.0
+                }
+            }
+        ]
+    },
     "nextEventVariableId": 1,
-    "nextTagId": 9,
+    "nextTagId": 10,
     "tagToId": {
         "BlueKey": 5,
         "Door Locked Door": 7,
         "Door Wooden Door": 6,
+        "Exit Door": 9,
         "Lift Lift": 8,
         "Player": 4,
         "target": 3

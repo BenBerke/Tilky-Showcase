@@ -7,7 +7,7 @@
 --
 -- Shows: AudioSource:Play / Stop / IsPlaying, and changing pitch from Lua.
 
-public number useRange = 24
+public number useRange = 96
 public Key useKey = Key.E
 public Key pitchKey = Key.R   -- R changes the playback speed
 

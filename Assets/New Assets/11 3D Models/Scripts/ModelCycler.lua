@@ -9,10 +9,10 @@
 -- appears on the next frame; a file that isn't loaded yet is loaded then.
 
 public string folder = "New Assets/11 3D Models/Models/Food/"
-public number useRange = 28
+public number useRange = 112
 public Key useKey = Key.E
 public number degreesPerSecond = 60
-public number bobHeight = 1.5
+public number bobHeight = 6
 
 -- Model files inside `folder`, with their extension (.glb, .obj, ...).
 local models = { "burger.glb", "cake-birthday.glb", "donut-sprinkles.glb", "apple.glb", "cupcake.glb" }

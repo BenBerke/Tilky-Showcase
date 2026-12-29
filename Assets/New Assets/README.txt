@@ -1,7 +1,7 @@
 SHOWCASE LEVELS
 ===============
 
-Eleven short levels, each introducing one Tilky feature. Each level's exit
+Twenty short levels, each introducing one Tilky feature. Each level's exit
 loads the next one; the last goes back to the first. Every level has its own
 folder with its level file (.bson) and art. "Shared" holds the textures and
 the scripts more than one level uses.
@@ -21,7 +21,8 @@ and dispatches to look at. Scripts do only what events don't do.
   05 Collectibles         Coins, a HUD counter, a gate that opens when all are found
                           Events: a level variable, Show Variable, Condition Met
   06 Flipbook Animation   Animated torches, spinning coins, a beeping beacon, a lever
-                          Scripts: Beacon.lua and Lever.lua (flipbook frame events)
+                          Events: Receive Ray, Play Flipbook, frames that call dispatches
+                          Scripts: Beacon.lua (changing the speed)
                           Animations: the .fpk files in "Animations"
   07 Sound                3D positional hum, a radio, sound pads
                           Events: Play Sound and Set Field on the pads
@@ -31,10 +32,26 @@ and dispatches to look at. Scripts do only what events don't do.
   09 Target Practice      Mouse input and raycast shooting
                           Scripts: Shooter.lua, Target.lua, TargetCounter.lua
   10 Room Over Room       One sector with two storeys stacked on top of each other
-                          Scripts: StoreyDisplay.lua (sector:GetFloor(i), floorCount)
+                          Events: Entity Enter and Exit on each floor
   11 3D Models            Furniture, cars on turntables, a model swapper, a garden
                           Scripts: Turntable.lua, ModelCycler.lua
-                          Models: the .glb files in "Models"
+                          Models: the .glb files in "Models"; the sofa has a Mesh collider
+  12 Lights and Shadows   Lamps, a spotlight, outline and blob shadows
+                          Component: Light. Scripts: Orbit.lua
+  13 Materials            Bumps, shine, depth and glow
+                          Materials: the .mat files in "Materials"
+  14 Model Animation      Robots and a windmill
+                          Events: Receive Ray, Play Model Animation, calls from a clip
+                          Animations: the .modelanim files in "Animations"
+  15 Gateways             A booth that is bigger inside, an endless corridor
+  16 Talking              A robot to talk to
+                          Events: Show Message with templates, a level variable
+  17 Visual Scripting     Scripts made from blocks: the .vscript files in "Scripts"
+  18 Shaders              Moving water, an underwater tunnel, an old film
+                          Scripts: ShaderZone.lua, LevelVertexShader.lua
+  19 Player Moves         Crouch, double jump, coyote time, view effects
+  20 Third Person         The camera behind an animated player
+                          Scripts: BodyAnimator.lua
 
 Shared scripts (Shared/Scripts):
   LevelIntro.lua   fades the level title out after a few seconds
@@ -45,6 +62,7 @@ Shared scripts (Shared/Scripts):
 How to play and export: README_.txt
 
 Controls: WASD move, mouse look, Shift run, Space jump, E use,
+Left Ctrl crouch (19),
 F (beacon in 06), R (radio speed in 07), 1/2/3 (time of day in 08),
 left mouse button (shoot in 09).
 

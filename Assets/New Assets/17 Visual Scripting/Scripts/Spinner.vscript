@@ -1,0 +1,139 @@
+{
+	"blocks": [
+		{
+			"def": "event.Update",
+			"id": 0,
+			"next": 1,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "variable.change",
+			"id": 1,
+			"inputs": [
+				{
+					"variable": 1
+				},
+				{
+					"block": 2
+				}
+			],
+			"next": 4,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "math.arithmetic",
+			"id": 2,
+			"inputs": [
+				{
+					"variable": 0
+				},
+				{
+					"choice": "multiply"
+				},
+				{
+					"block": 3
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "get.GameTime.{clock}deltatime",
+			"id": 3,
+			"inputs": [
+				{
+					"choice": "deltaTime"
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "set.Transform.{space}rotation",
+			"id": 4,
+			"inputs": [
+				{
+					"block": 5
+				},
+				{
+					"block": 7
+				},
+				{
+					"choice": "rotation"
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "get.Entity.{component}",
+			"id": 5,
+			"inputs": [
+				{
+					"block": 6
+				},
+				{
+					"choice": "transform"
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "global.entity",
+			"id": 6,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "call.mathT.QuaternionFromEuler",
+			"id": 7,
+			"inputs": [
+				0.0,
+				{
+					"variable": 1
+				},
+				0.0
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		}
+	],
+	"nextBlockId": 8,
+	"nextVariableId": 2,
+	"variables": [
+		{
+			"default": 45.0,
+			"id": 0,
+			"name": "degreesPerSecond",
+			"public": true,
+			"type": "number"
+		},
+		{
+			"default": 0.0,
+			"id": 1,
+			"name": "angle",
+			"public": false,
+			"type": "number"
+		}
+	],
+	"version": 1
+}

@@ -9,7 +9,7 @@
 -- Shows: Input.GetMouseButtonDown, camera:Raycast, reading a raycast hit,
 -- and calling a function in another entity's script.
 
-public number range = 1000
+public number range = 4000
 public number shotsPerSecond = 4
 public string shotSound = "New Assets/09 Target Practice/Sounds/laser.wav"
 

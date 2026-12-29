@@ -11,7 +11,7 @@
 --     screen to run it.
 --
 --  Every level ends with a glowing blue exit. Walk into it to load the next
---  level. The last level (11) leads back to the first.
+--  level. The last level (20) leads back to the first.
 --  In the editor, pressing Stop always returns you to the level you started
 --  playing from.
 --
@@ -21,6 +21,7 @@
 --      Shift            run
 --      Space            jump
 --      E                use doors, switches, levers, the radio and the food stand
+--      Left Ctrl        crouch (level 19)
 --      F                speed up the beacon (level 06)
 --      R                change the radio's speed (level 07)
 --      1 / 2 / 3        day, sunset, night (level 08)
@@ -41,6 +42,15 @@
 --  09 Target Practice      shooting with raycasts
 --  10 Room Over Room       one sector with two storeys stacked on top of each other
 --  11 3D Models            furniture, spinning cars, a model swapper, a garden
+--  12 Lights and Shadows   lamps, a spotlight, outline and blob shadows
+--  13 Materials            bumps, shine, depth and glow
+--  14 Model Animation      robots and a windmill that move
+--  15 Gateways             a booth bigger on the inside, an endless corridor
+--  16 Talking              a robot to talk to, a warning at a door
+--  17 Visual Scripting     a spinner, a talking pad and a jump pad
+--  18 Shaders              moving water and trees, an underwater tunnel, an old film
+--  19 Player Moves         crouching, a double jump, coyote time, view effects
+--  20 Third Person         the camera behind an animated player
 --
 --  Each folder holds that level's file and its art. "Shared" holds the
 --  textures and the scripts more than one level uses.

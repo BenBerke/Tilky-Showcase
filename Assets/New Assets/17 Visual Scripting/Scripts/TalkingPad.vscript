@@ -1,0 +1,201 @@
+{
+	"blocks": [
+		{
+			"def": "event.ontrigger{contact}",
+			"id": 0,
+			"inputs": [
+				{
+					"choice": "OnTriggerEnter"
+				}
+			],
+			"next": 1,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"bodies": [
+				3,
+				null
+			],
+			"def": "flow.if",
+			"id": 1,
+			"inputs": [
+				{
+					"block": 2
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "call.Entity.HasTag",
+			"id": 2,
+			"inputs": [
+				{
+					"local": "other",
+					"source": 0
+				},
+				"Player"
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "call.Game.MessageBox.Show",
+			"id": 3,
+			"inputs": [
+				{
+					"block": 4
+				},
+				"Dialogue",
+				null,
+				null
+			],
+			"next": 5,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "list.get",
+			"id": 4,
+			"inputs": [
+				{
+					"variable": 0
+				},
+				{
+					"variable": 1
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "variable.change",
+			"id": 5,
+			"inputs": [
+				{
+					"variable": 1
+				},
+				1.0
+			],
+			"next": 6,
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"bodies": [
+				9,
+				null
+			],
+			"def": "flow.if",
+			"id": 6,
+			"inputs": [
+				{
+					"block": 7
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "logic.operation",
+			"id": 7,
+			"inputs": [
+				{
+					"variable": 1
+				},
+				{
+					"choice": "greater"
+				},
+				{
+					"block": 8
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "list.count",
+			"id": 8,
+			"inputs": [
+				{
+					"variable": 0
+				}
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		},
+		{
+			"def": "variable.set",
+			"id": 9,
+			"inputs": [
+				{
+					"variable": 1
+				},
+				1.0
+			],
+			"position": [
+				40.0,
+				40.0
+			]
+		}
+	],
+	"nextBlockId": 10,
+	"nextVariableId": 2,
+	"variables": [
+		{
+			"default": null,
+			"id": 0,
+			"name": "lines",
+			"public": true,
+			"startsAs": {
+				"items": [
+					{
+						"type": "String",
+						"value": "I am a list."
+					},
+					{
+						"type": "String",
+						"value": "Every step on this pad shows my next line."
+					},
+					{
+						"type": "String",
+						"value": "Change my lines in the inspector: no block has to change."
+					},
+					{
+						"type": "String",
+						"value": "That was the last one. Now I start over."
+					}
+				],
+				"type": "List"
+			},
+			"type": "string[]"
+		},
+		{
+			"default": 1.0,
+			"id": 1,
+			"name": "next",
+			"public": false,
+			"type": "int"
+		}
+	],
+	"version": 1
+}

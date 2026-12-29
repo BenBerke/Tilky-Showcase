@@ -12,7 +12,7 @@
 public number slideDistance = 0     -- 0 = stands still; otherwise how far it slides each way
 public number slideSpeed = 1
 public Texture hitTexture = nil     -- picture after being hit
-public number sinkSpeed = 60
+public number sinkSpeed = 240
 
 local start            -- starting position (a Vector3 copy)
 local time = 0
@@ -42,9 +42,9 @@ function Update()
     local dt = GameTime.deltaTime
 
     if isDown then
-        -- Sink until it is completely under the floor (32 units), then stop.
-        if sunk < 32 then
-            local step = math.min(sinkSpeed * dt, 32 - sunk)
+        -- Sink until it is completely under the floor (128 units), then stop.
+        if sunk < 128 then
+            local step = math.min(sinkSpeed * dt, 128 - sunk)
             sunk = sunk + step
             entity.transform:AddPosition(Vector3(0, -step, 0))
         end

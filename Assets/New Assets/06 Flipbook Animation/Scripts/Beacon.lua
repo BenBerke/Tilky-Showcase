@@ -1,29 +1,22 @@
 -- Beacon.lua
--- A warning light that beeps every time it lights up.
+-- Press F near the warning light to make it blink faster.
 --
--- The blinking itself needs no code: the entity's Flipbook plays
--- beacon_blink.fpk (two frames, "on" and "off", looping). The "on" frame's
--- Event Function is set to "Beep", so the flipbook calls the function below
--- each time the light comes on - the sound always stays in time with the
--- picture, whatever speed the flipbook plays at.
+-- The blinking and the beeps need no code. The entity's Flipbook plays
+-- beacon_blink.fpk (two frames, "on" and "off", looping), and the "on" frame
+-- calls this entity's Beep dispatch, a Play Sound. So the sound always stays
+-- in time with the picture, whatever speed the flipbook plays at.
 --
--- Attach to: an entity with a Transform, a Sprite, a Flipbook and an Audio
--- Source.
+-- Attach to: an entity with a Transform, a Sprite and a Flipbook.
 --
--- Shows: flipbook frame events, and changing a flipbook's speed.
+-- Shows: changing a flipbook's speed.
 
 public Key fasterKey = Key.F  -- press F near the beacon to make it blink faster
-public number useRange = 40
+public number useRange = 160
 
 local player
 
 function Start()
     player = Game.FindEntity("Player")
-end
-
--- Called by the flipbook, with the name of the frame that was reached.
-function Beep(frameName)
-    entity.audioSource:Play()
 end
 
 function Update()

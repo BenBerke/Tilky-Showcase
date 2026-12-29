@@ -9,7 +9,7 @@
 
 public string tagName = "target"
 public Sector gate = nil
-public number gateOpenHeight = 48
+public number gateOpenHeight = 192
 public Entity speaker = nil   -- plays when the gate opens
 
 local total = 0
@@ -31,7 +31,7 @@ function Update()
     if down >= total and not opened then
         opened = true
         entity.uiText.text = "All targets down! The gate is open."
-        if gate ~= nil then gate:MoveCeilingTo(1, gate.floorHeight + gateOpenHeight, 40) end
+        if gate ~= nil then gate:MoveCeilingTo(1, gate.floorHeight + gateOpenHeight, 160) end
         if speaker ~= nil and speaker.audioSource ~= nil then speaker.audioSource:Play() end
     end
 end
