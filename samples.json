@@ -4,12 +4,12 @@
     {
       "id": "tilky-showcase",
       "name": "Tilky Showcase",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "description": "Twenty short levels, each showing one feature: from movement, doors, lifts, sound and 3D models to lights and shadows, materials, gateways, dialogue, visual scripting, shaders and a third person camera. Built mostly with events and dispatches; every script is fully commented.",
       "projectFolder": "Tilky Showcase",
-      "downloadUrl": "https://github.com/BenBerke/Tilky-Showcase/releases/download/v2.3.0/Tilky_Showcase-2.3.0.zip",
-      "size": 7209324,
-      "sha256": "24c5768e1949972ab802f6e6c5d4c63f78b2403ef886aaa94599d6fbc0761acc",
+      "downloadUrl": "https://github.com/BenBerke/Tilky-Showcase/releases/download/v2.3.1/Tilky_Showcase-2.3.1.zip",
+      "size": 7209570,
+      "sha256": "6db41b581f244b25c9671b806f45c33d3d4dd83bbff5066bbbd3b4c81c1b19c3",
       "minEngineVersion": "2.3.0"
     },
     {
